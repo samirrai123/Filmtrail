@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "754572673906",
+    "project_id": "filmtrail-16b1f",
+    "storage_bucket": "filmtrail-16b1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:754572673906:android:3cbaac8a83e61f0f94d3eb",
+        "android_client_info": {
+          "package_name": "com.example.filmtrail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBca7IXWHrRPc-8L7uK2BDjDjjUcpNf9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "filmtrail-migration",
+  "version": "1.0.0",
+  "description": "SQLite to MongoDB migration script for Filmtrail app",
+  "main": "migrate_sqlite_to_mongodb.js",
+  "scripts": {
+    "migrate": "node migrate_sqlite_to_mongodb.js",
+    "start": "node migrate_sqlite_to_mongodb.js"
+  },
+  "keywords": [
+    "mongodb",
+    "sqlite",
+    "migration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.3.0",
+    "sqlite3": "^5.1.6"
+  }
+}
+
